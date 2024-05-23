@@ -14,7 +14,9 @@ iprf3 -s
 на HQ-R
 apt-get install 
 
+https://github.com/NylonCS Гитхаб Андрюхи.
 
 https://docs.google.com/document/d/1WT_bEKFS1paJ_SWBPdON515UEOWF0kHbe-BEETG0rvw/edit Докс Андрюхи
 
+https://github.com/ItsLiventsev/NetSys_Demo_2024/blob/main/README.md   Ориг. гитхаб
 
